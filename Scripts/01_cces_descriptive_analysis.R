@@ -31,11 +31,13 @@ ccesCombined |> saveRDS(file = file.path(dataPath, ccesCombinedFilename))
 immigrationQuestions <- list(
   `Increase Patrols` = list(
     Wordings = "Increase the number of border patrols on the US-Mexican border.",
+    InQualtrics = TRUE,
     Years = c(2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
   ),
   `Legal Status Amnesty` = list(
     Wordings = "Grant legal status to all illegal immigrants who have held jobs 
     and paid taxes for at least 3 years, and not been convicted of any felony crimes.",
+    InQualtrics = TRUE,
     Years = c(2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026)
   ),
   `Legal Status for Dreamers` = list(
@@ -52,19 +54,23 @@ immigrationQuestions <- list(
       "Grant legal status to people who were brought to the US illegally as children, 
       but who have graduated from a US high school (2016)."
     ),
+    InQualtrics = c(TRUE, FALSE, TRUE), # recommendation: no revisions
     Years = c(2016, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026)
   ),
   `Police Questioning` = list(
     Wordings = "Allow police to question anyone they think may be in the country illegally.",
+    InQualtrics = TRUE,
     Years = c(2010, 2011, 2012, 2013, 2014, 2015, 2017)
   ),
   `Build a Wall` = list(
     Wordings = "Build a wall between the US and Mexico.",
+    InQualtrics = TRUE,
     Years = c(2017, 2021, 2023, 2024, 2025, 2026)
   ),
   `Increase Spending Plus Wall` = list(
     Wordings = "Increase spending on border security by $25 billion, 
     including building a wall between the US and Mexico.",
+    InQualtrics = TRUE,
     Years = c(2018, 2020, 2022)
   ),
   `Fine Businesses` = list(
@@ -73,10 +79,12 @@ immigrationQuestions <- list(
       
       "Fine businesses (2010)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
     Years = c(2010, 2012, 2013, 2014, 2015, 2016, 2017)
   ),
   `Identify and Deport` = list(
     Wordings = "Identify and deport illegal immigrants.",
+    InQualtrics = TRUE,
     Years = c(2014, 2015, 2016, 2017, 2026)
   ),
   `Withold Federal Funds` = list(
@@ -86,6 +94,7 @@ immigrationQuestions <- list(
       
       "Withholds federal funds from states and localities that do not follow federal immigration laws (2017)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics
     Years = c(2017, 2018, 2019, 2020, 2021)
   ),
   `End Birthright` = list(
@@ -95,6 +104,7 @@ immigrationQuestions <- list(
       "End birthright citizenship, or automatic citizenship for infants born in the 
       United States to parents who are in the country illegally or on temporary visas (2025, 2026)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: convert to more recent question
     Years = c(2012, 2013, 2025, 2026)
   ),
   `Ban Muslim Countries` = list(
@@ -107,6 +117,7 @@ immigrationQuestions <- list(
       
       "Admit no refugees from Syria (2016)."
     ),
+    InQualtrics = c(FALSE, FALSE, FALSE), # recommendation: add top question to qualtrics
     Years = c(2016, 2017, 2018, 2025)
   ),
   `Increase Visas` = list(
@@ -115,6 +126,7 @@ immigrationQuestions <- list(
       
       "Increase the number of guest workers allowed to come legally to the US (2010)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
     Years = c(2010, 2015, 2016, 2017)
   ),
   `Eliminate Lottery` = list(
@@ -124,11 +136,13 @@ immigrationQuestions <- list(
       
       "Reduce legal immigration by eliminating the visa lottery and ending family-based migration (2018)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
     Years = c(2018, 2020, 2022)
   ),
   `Require Detention for Theft` = list(
     Wordings = "Require detention of undocumented immigrants charged with theft-related crimes and 
     allow states to sue the federal government for immigration failures.",
+    InQualtrics = FALSE, # recommendation: add to qualtrics
     Years = c(2025, 2026)
   ),
   `Reentry Detention` = list(
@@ -139,42 +153,51 @@ immigrationQuestions <- list(
       "Increases criminal penalties for individuals in the country illegally who are 
       convicted of certain crimes, deported, and then re-enter the US illegally (2017)."
     ),
+    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics
     Years = c(2017, 2018)
   ),
   `Prohibit Hospital and School Usage` = list(
     Wordings = "Prohibit illegal immigrants from using emergency hospital care and public schools.",
+    InQualtrics = TRUE,
     Years = c(2012, 2013)
   ),
   `Deny Asylum` = list(
     Wordings = "Deny access to asylum for immigrants who cross the US-Mexico border illegally",
+    InQualtrics = TRUE,
     Years = 2024
   ),
   `Overturn Wall Funds` = list(
     Wordings = "Overturn President Trump’s order to use $6 billion of defense funds 
     to pay for the construction of a wall.",
+    InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
     Years = 2019
   ),
   `Reduce Legal Immigration` = list(
     Wordings = "Reduce legal immigration by 50 percent.",
+    InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
     Years = 2019
   ),
   `Dreamers Plus Build a Wall Plus Lottery` = list(
     Wordings = "Grant legal status to DACA children, spend $25 billion on construction of the border wall, 
     and reduce legal immigration by eliminating the visa lottery and ending family-based migration.",
+    InQualtrics = TRUE,
     Years = 2018
   ),
   `Increase Deportations` = list(
     Wordings = "Calls for immigration laws to be followed without exemption, including 
     detention by local and state police, for any 'classes or categories of removable aliens'.",
+    InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
     Years = 2017
   ),
   `Require Local Reporting` = list(
     Wordings = "Require local police departments to report to the federal government anyone 
     they identify as an illegal immigrant.",
+    InQualtrics = TRUE,
     Years = 2017
   ),
   `Ban Muslims` = list(
     Wordings = "Ban Muslims from immigrating to the US.",
+    InQualtrics = FALSE, # recommendation: add to qualtrics
     Years = 2016
   )
 )
