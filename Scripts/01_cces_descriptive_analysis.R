@@ -94,7 +94,7 @@ immigrationQuestions <- list(
       
       "Withholds federal funds from states and localities that do not follow federal immigration laws (2017)."
     ),
-    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics
+    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (checkbox)
     Years = c(2017, 2018, 2019, 2020, 2021)
   ),
   `End Birthright` = list(
@@ -104,7 +104,7 @@ immigrationQuestions <- list(
       "End birthright citizenship, or automatic citizenship for infants born in the 
       United States to parents who are in the country illegally or on temporary visas (2025, 2026)."
     ),
-    InQualtrics = c(TRUE, FALSE), # recommendation: convert to more recent question
+    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (support/oppose)
     Years = c(2012, 2013, 2025, 2026)
   ),
   `Ban Muslim Countries` = list(
@@ -117,7 +117,7 @@ immigrationQuestions <- list(
       
       "Admit no refugees from Syria (2016)."
     ),
-    InQualtrics = c(FALSE, FALSE, FALSE), # recommendation: add top question to qualtrics
+    InQualtrics = c(FALSE, FALSE, FALSE), # recommendation: add top question to qualtrics (checkbox)
     Years = c(2016, 2017, 2018, 2025)
   ),
   `Increase Visas` = list(
@@ -142,7 +142,7 @@ immigrationQuestions <- list(
   `Require Detention for Theft` = list(
     Wordings = "Require detention of undocumented immigrants charged with theft-related crimes and 
     allow states to sue the federal government for immigration failures.",
-    InQualtrics = FALSE, # recommendation: add to qualtrics
+    InQualtrics = FALSE, # recommendation: add to qualtrics (support/oppose)
     Years = c(2025, 2026)
   ),
   `Reentry Detention` = list(
@@ -153,7 +153,7 @@ immigrationQuestions <- list(
       "Increases criminal penalties for individuals in the country illegally who are 
       convicted of certain crimes, deported, and then re-enter the US illegally (2017)."
     ),
-    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics
+    InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (support/oppose)
     Years = c(2017, 2018)
   ),
   `Prohibit Hospital and School Usage` = list(
@@ -197,7 +197,7 @@ immigrationQuestions <- list(
   ),
   `Ban Muslims` = list(
     Wordings = "Ban Muslims from immigrating to the US.",
-    InQualtrics = FALSE, # recommendation: add to qualtrics
+    InQualtrics = FALSE, # recommendation: add to qualtrics (checkbox)
     Years = 2016
   )
 )
