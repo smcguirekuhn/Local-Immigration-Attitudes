@@ -46,7 +46,7 @@ immigrationQuestions <- list(
     Wordings = c(
       "Provide permanent resident status to children of immigrants who were brought to 
       the United States by their parents (also known as Dreamers). Provide these immigrants a 
-      pathway to citizenship if they meet the citizenship requirements and commit no crimes 
+      pathway to citizenship if they meet the citizenship requirements and have committed no crimes 
       (2019, 2020, 2021, 2023, 2024, 2025, 2026).",
       
       "Provide legal status to children of immigrants who were already in the United States
