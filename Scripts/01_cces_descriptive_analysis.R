@@ -28,6 +28,8 @@ ccesCombined <- list.files(
 ccesCombined |> saveRDS(file = file.path(dataPath, ccesCombinedFilename))
 
 # compile history of immigration question appearance on ces surveys ----
+# Wordings and Years document historical CES items. InQualtrics and the inline recommendations
+# record the RA’s review of the draft. Decision comments record the December 11, 2026 survey decisions.
 immigrationQuestions <- list(
   `Increase Patrols` = list(
     Wordings = "Increase the number of border patrols on the US-Mexican border.",
@@ -55,6 +57,11 @@ immigrationQuestions <- list(
       but who have graduated from a US high school (2016)."
     ),
     InQualtrics = c(TRUE, FALSE, TRUE), # recommendation: no revisions
+    # Decision: Keep the 2016 checkbox. Omit the 2018 DACA version with citizenship in 10 years.
+    # The recurring support/oppose item uses shorter wording to fit the grid:
+    # "Provide permanent resident status to children of immigrants who were brought to the US
+    # by their parents (Dreamers). Provide these immigrants a pathway to citizenship if they
+    # meet the citizenship requirements and commit no crimes."
     Years = c(2016, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026)
   ),
   `Police Questioning` = list(
@@ -80,6 +87,7 @@ immigrationQuestions <- list(
       "Fine businesses (2010)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
+    # Decision: Keep the checkbox specifying businesses that hire illegal immigrants. Omit the 2010 wording.
     Years = c(2010, 2012, 2013, 2014, 2015, 2016, 2017)
   ),
   `Identify and Deport` = list(
@@ -95,6 +103,8 @@ immigrationQuestions <- list(
       "Withholds federal funds from states and localities that do not follow federal immigration laws (2017)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (checkbox)
+    # Decision: Add the 2017 states-and-localities wording as a checkbox.
+    # Retain the 2018–21 local-police reporting version in the support/oppose grid.
     Years = c(2017, 2018, 2019, 2020, 2021)
   ),
   `End Birthright` = list(
@@ -105,6 +115,8 @@ immigrationQuestions <- list(
       United States to parents who are in the country illegally or on temporary visas (2025, 2026)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (support/oppose)
+    # Decision: Add the 2025–26 wording covering parents on temporary visas as a support/oppose row.
+    # Retain the 2012–13 checkbox.
     Years = c(2012, 2013, 2025, 2026)
   ),
   `Ban Muslim Countries` = list(
@@ -118,6 +130,9 @@ immigrationQuestions <- list(
       "Admit no refugees from Syria (2016)."
     ),
     InQualtrics = c(FALSE, FALSE, FALSE), # recommendation: add top question to qualtrics (checkbox)
+    # Decision: Omit all three versions. The 2017–18 item asks about a specific Trump-era travel ban
+    # and may capture anti-Muslim attitudes more than attitudes toward immigration generally.
+    # Also retain the RA’s exclusions of the 2025 country-ban and 2016 Syrian-refugee versions.
     Years = c(2016, 2017, 2018, 2025)
   ),
   `Increase Visas` = list(
@@ -127,6 +142,7 @@ immigrationQuestions <- list(
       "Increase the number of guest workers allowed to come legally to the US (2010)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
+    # Decision: Keep the overseas-worker visa checkbox. Omit the 2010 guest-worker wording.
     Years = c(2010, 2015, 2016, 2017)
   ),
   `Eliminate Lottery` = list(
@@ -137,12 +153,15 @@ immigrationQuestions <- list(
       "Reduce legal immigration by eliminating the visa lottery and ending family-based migration (2018)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: no revisions
+    # Decision: Keep the standalone version specifying 50 percent over 10 years.
+    # Omit the 2018 standalone version without that target. Retain the separate 2018 policy package.
     Years = c(2018, 2020, 2022)
   ),
   `Require Detention for Theft` = list(
     Wordings = "Require detention of undocumented immigrants charged with theft-related crimes and 
     allow states to sue the federal government for immigration failures.",
     InQualtrics = FALSE, # recommendation: add to qualtrics (support/oppose)
+    # Decision: Add the 2025–26 wording as one support/oppose row, including both provisions.
     Years = c(2025, 2026)
   ),
   `Reentry Detention` = list(
@@ -154,6 +173,8 @@ immigrationQuestions <- list(
       convicted of certain crimes, deported, and then re-enter the US illegally (2017)."
     ),
     InQualtrics = c(TRUE, FALSE), # recommendation: add to qualtrics (support/oppose)
+    # Decision: Add the 2017 prior-conviction wording as a support/oppose row.
+    # Retain the separate 2018 row about prison for anyone who reenters after deportation.
     Years = c(2017, 2018)
   ),
   `Prohibit Hospital and School Usage` = list(
@@ -170,11 +191,13 @@ immigrationQuestions <- list(
     Wordings = "Overturn President Trump’s order to use $6 billion of defense funds 
     to pay for the construction of a wall.",
     InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
+    # Decision: Follow the RA recommendation and omit this 2019 item.
     Years = 2019
   ),
   `Reduce Legal Immigration` = list(
     Wordings = "Reduce legal immigration by 50 percent.",
     InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
+    # Decision: Follow the RA recommendation and omit this standalone 2019 item.
     Years = 2019
   ),
   `Dreamers Plus Build a Wall Plus Lottery` = list(
@@ -187,6 +210,7 @@ immigrationQuestions <- list(
     Wordings = "Calls for immigration laws to be followed without exemption, including 
     detention by local and state police, for any 'classes or categories of removable aliens'.",
     InQualtrics = FALSE, # recommendation: no revisions (exclude from qualtrics)
+    # Decision: Follow the RA recommendation and omit this 2017 item.
     Years = 2017
   ),
   `Require Local Reporting` = list(
@@ -198,6 +222,8 @@ immigrationQuestions <- list(
   `Ban Muslims` = list(
     Wordings = "Ban Muslims from immigrating to the US.",
     InQualtrics = FALSE, # recommendation: add to qualtrics (checkbox)
+    # Decision: Omit this checkbox. It measures anti-Muslim attitudes more directly than
+    # attitudes toward immigration generally.
     Years = 2016
   )
 )
